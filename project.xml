@@ -1,0 +1,7 @@
+<project>
+	<targets>
+		<target name="target1">
+			<display width="360" height="360" />
+		</target>
+	</targets>
+</project>

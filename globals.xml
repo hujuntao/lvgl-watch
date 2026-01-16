@@ -1,0 +1,30 @@
+<globals>
+	<api>
+		<!-- Add <enumdefs> here -->
+	</api>
+
+	<consts>
+		<!-- Add <px>, <int>, <color> etc here -->
+	</consts>
+
+	<styles>
+		<!-- Add <style> tags here -->
+	</styles>
+
+	<subjects>
+		<!-- Add <int>, <string>, or <float> subjects here -->
+	</subjects>
+
+	<images>
+		<file name="ui_watch_bg" src_path="/images/ui_watch_bg.png" />
+		<file name="ui_watch_hour" src_path="/images/ui_watch_hour.png" />
+		<file name="ui_watch_min" src_path="/images/ui_watch_min.png" />
+		<file name="ui_watch_sec" src_path="/images/ui_watch_sec.png" />
+
+		<!-- Add <file> or <data> tags here -->
+	</images>
+
+	<fonts>
+		<!-- Add <bin> , <tiny_ttf>, <freetype> tags here -->
+	</fonts>
+</globals>
